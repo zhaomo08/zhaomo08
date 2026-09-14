@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | [**memmy-agent**](https://github.com/zhaomo08/memmy-agent) | 个人 AI Agent 与本地记忆中枢，让 Claude Code 和 Codex 共享同一份长期记忆 | TypeScript |
 | [**it-tools**](https://github.com/zhaomo08/it-tools) | 自部署 IT-Tools：编码转换、加解密、格式化、生成器等开发者常用在线工具集 | Vue |
-| [**bailian-mcp-demo**](https://github.com/zhaomo08/bailian-mcp-demo) | 阿里云百炼 MCP 四种接入方式的 FastMCP 示例 | Python |
+| [**pulsedeck**](https://github.com/zhaomo08/pulsedeck) | Local-first 轻量主机监控面板，通过 SSH 采集 macOS / Linux 状态 | JavaScript |
 | [**sepia-lint**](https://github.com/zhaomo08/sepia-lint) | 确定性 AI 套话检查器，扫 release notes / PR 描述 / 文档。不调模型、不联网、零 token，可挂 CI | Node.js |
 | [**youtube-surge-modules**](https://github.com/zhaomo08/youtube-surge-modules) | 整理优化过的 YouTube 字幕与去广告 Surge 模块 | Surge |
 
